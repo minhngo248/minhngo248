@@ -1,17 +1,17 @@
 # Hi there, I'm Minh!
 
-## 🚀 Java Backend Developer | Cloud Enthusiast
+## 🚀 Software Engineer | Cloud Enthusiast
 
-I'm a passionate backend developer specializing in building scalable, high-performance applications. I love architecting robust systems that can handle real-world challenges and scale gracefully. My focus is on creating clean, maintainable code while leveraging modern cloud technologies and DevOps practices to deliver exceptional solutions.
+I'm a passionate software engineer specializing in building scalable, high-performance applications. I love architecting robust systems that can handle real-world challenges and scale gracefully. My focus is on creating clean, maintainable code while leveraging modern cloud technologies and DevOps practices to deliver exceptional solutions.
 
 ### 💡 What I Do
 
-- 🔧 Build scalable backend systems with **Java** and **Spring Boot**
-- ☁️ Design and deploy cloud-native applications on **AWS**, and **GCP**
+- 🔧 Build scalable backend systems
+- ☁️ Design and deploy cloud-native applications
 - 🐳 Containerize applications with **Docker** and orchestrate with **Kubernetes**
 - 🔄 Implement CI/CD pipelines for seamless deployments
 - 📊 Optimize application performance and database queries
-- 🛠️ Embrace Infrastructure as Code with **CloudFormation**
+- 🛠️ Embrace Infrastructure as Code
 
 ### 🎓 Education
 
@@ -35,7 +35,6 @@ I'm a passionate backend developer specializing in building scalable, high-perfo
 #### Frameworks & Libraries
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
 
 #### Cloud & DevOps
@@ -43,10 +42,8 @@ I'm a passionate backend developer specializing in building scalable, high-perfo
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 #### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
